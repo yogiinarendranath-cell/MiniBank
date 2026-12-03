@@ -1,0 +1,19 @@
+﻿# Node / Angular
+node_modules/
+dist/
+.angular/
+
+# .NET
+bin/
+obj/
+*.user
+
+# Environment / Secrets
+appsettings.json
+appsettings.*.json
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.swp
