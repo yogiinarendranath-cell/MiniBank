@@ -4,9 +4,10 @@ import { LoginPage } from './pages/login/login.page';
 import { DashboardPage } from './pages/dashboard/dashboard.page';
 import { TransferPage } from './pages/transfer/transfer.page';
 import { HistoryPage } from './pages/history/history.page';
+import { LandingPage } from './pages/landing/landing.page';
 
 export const routes: Routes = [
-  { path: '', redirectTo: 'dashboard', pathMatch: 'full' },
+  { path: '', component: LandingPage },
   { path: 'login', component: LoginPage },
   { path: 'dashboard', component: DashboardPage, canActivate: [authGuard] },
   { path: 'transfer', component: TransferPage, canActivate: [authGuard] },
